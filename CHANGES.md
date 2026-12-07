@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.11.1 (12/6/26)
+* Changed: Updated the plugin updater to version 6.0.
+
 ## 1.11.0 (10/22/26)
 * Added: Support for Mai Display Taxonomy plugin in CCA settings.
 * Added: Pagination setting for archive content areas.
