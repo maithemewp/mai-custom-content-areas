@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.11.2 (12/17/26)
+* Changed: Tested up to WordPress 7.2.
+* Fixed: A PHP 8.5 deprecation notice from a `case` ending in a semicolon.
+
 ## 1.11.1 (12/6/26)
 * Changed: Updated the plugin updater to version 6.0.
 

@@ -1,0 +1,151 @@
+parameters:
+	ignoreErrors:
+		-
+			message: '#^Function get_field not found\.$#'
+			identifier: function.notFound
+			count: 1
+			path: blocks/mai-cca/block.php
+
+		-
+			message: '#^Function mai_get_post_content not found\.$#'
+			identifier: function.notFound
+			count: 1
+			path: blocks/mai-cca/block.php
+
+		-
+			message: '#^Function mai_get_template_part_ids not found\.$#'
+			identifier: function.notFound
+			count: 1
+			path: blocks/mai-cca/block.php
+
+		-
+			message: '#^Access to property \$category on an unknown class Mai_Template_Part_ACF_Location\.$#'
+			identifier: class.notFound
+			count: 2
+			path: includes/acf-location.php
+
+		-
+			message: '#^Access to property \$label on an unknown class Mai_Template_Part_ACF_Location\.$#'
+			identifier: class.notFound
+			count: 2
+			path: includes/acf-location.php
+
+		-
+			message: '#^Access to property \$name on an unknown class Mai_Template_Part_ACF_Location\.$#'
+			identifier: class.notFound
+			count: 2
+			path: includes/acf-location.php
+
+		-
+			message: '#^Access to property \$object_type on an unknown class Mai_Template_Part_ACF_Location\.$#'
+			identifier: class.notFound
+			count: 2
+			path: includes/acf-location.php
+
+		-
+			message: '#^Access to property \$public on an unknown class Mai_Template_Part_ACF_Location\.$#'
+			identifier: class.notFound
+			count: 2
+			path: includes/acf-location.php
+
+		-
+			message: '#^Property WP_Post\:\:\$post_type \(string\) in isset\(\) is not nullable\.$#'
+			identifier: isset.property
+			count: 1
+			path: includes/compatibility.php
+
+		-
+			message: '#^Constant MAI_CCA_PLUGIN_URL not found\.$#'
+			identifier: constant.notFound
+			count: 1
+			path: includes/fields.php
+
+		-
+			message: '#^Constant MAI_CCA_VERSION not found\.$#'
+			identifier: constant.notFound
+			count: 1
+			path: includes/fields.php
+
+		-
+			message: '#^Anonymous function has an unused use \$priority\.$#'
+			identifier: closure.unusedUse
+			count: 3
+			path: includes/functions.php
+
+		-
+			message: '#^Call to function method_exists\(\) with WP_Screen and ''is_block_editor'' will always evaluate to true\.$#'
+			identifier: function.alreadyNarrowedType
+			count: 1
+			path: includes/functions.php
+
+		-
+			message: '#^Constant HOUR_IN_SECONDS not found\.$#'
+			identifier: constant.notFound
+			count: 1
+			path: includes/functions.php
+
+		-
+			message: '#^PHPDoc tag @param references unknown parameter\: \$ad$#'
+			identifier: parameter.notFound
+			count: 1
+			path: includes/functions.php
+
+		-
+			message: '#^PHPDoc tag @param references unknown parameter\: \$type$#'
+			identifier: parameter.notFound
+			count: 1
+			path: includes/functions.php
+
+		-
+			message: '#^Function is_product not found\.$#'
+			identifier: function.notFound
+			count: 1
+			path: includes/utilities.php
+
+		-
+			message: '#^Function is_product_taxonomy not found\.$#'
+			identifier: function.notFound
+			count: 1
+			path: includes/utilities.php
+
+		-
+			message: '#^Function is_shop not found\.$#'
+			identifier: function.notFound
+			count: 2
+			path: includes/utilities.php
+
+		-
+			message: '#^PHPDoc tag @return has invalid value \(string\.\)\: Unexpected token "\.", expected TOKEN_HORIZONTAL_WS at offset 285 on line 14$#'
+			identifier: phpDoc.parseError
+			count: 1
+			path: includes/utilities.php
+
+		-
+			message: '#^Constant MAI_CCA_INCLUDES_DIR not found\.$#'
+			identifier: constant.notFound
+			count: 1
+			path: mai-custom-content-areas.php
+
+		-
+			message: '#^Constant MAI_CCA_PLUGIN_DIR not found\.$#'
+			identifier: constant.notFound
+			count: 1
+			path: mai-custom-content-areas.php
+
+		-
+			message: '#^Method Mai_CCA_Plugin\:\:run\(\) should return Mai_CCA_Block but empty return statement found\.$#'
+			identifier: return.empty
+			count: 1
+			path: mai-custom-content-areas.php
+
+		-
+			message: '#^Method Mai_CCA_Plugin\:\:run\(\) should return Mai_CCA_Block but return statement is missing\.$#'
+			identifier: return.missing
+			count: 1
+			path: mai-custom-content-areas.php
+
+		-
+			message: '#^Static property Mai_CCA_Plugin\:\:\$instance \(Mai_CCA_Plugin\) in isset\(\) is not nullable\.$#'
+			identifier: isset.property
+			count: 1
+			path: mai-custom-content-areas.php
