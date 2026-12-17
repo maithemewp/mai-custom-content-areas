@@ -814,7 +814,7 @@ function maicca_is_editor() {
 	$context = maicca_get_request_context();
 
 	switch ( $context ) {
-		case 'admin';
+		case 'admin':
 		case 'admin_ajax':
 		case 'admin_rest':
 		case 'editor':
