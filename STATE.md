@@ -3,7 +3,7 @@ Updated: 2026-12-17 by Claude (Opus 5.5)
 
 ## Now
 
-1.11.2 is released (GitHub release made by the tag workflow). It fixes a `case` ending in a semicolon in `maicca_is_editor()`, which PHP 8.5 deprecates, and ships the fleet exclusion list, `Tested up to: 7.2` and PHPStan at level 5 with a baseline. Composer deps are current (PUC 6.0, deployable-guard 1.2.0).
+1.11.2 is released (GitHub release made by the tag workflow). It fixes a `case` ending in a semicolon in `maicca_is_editor()`, which PHP 8.5 deprecates, and adds `Tested up to: 7.2`. The repo also carries the fleet exclusion list and PHPStan at level 5 with a baseline, neither of which ships to sites. Composer deps are current (PUC 6.0, deployable-guard 1.2.0).
 
 ## Next
 
