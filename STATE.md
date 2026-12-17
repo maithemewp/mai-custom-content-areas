@@ -1,13 +1,12 @@
 # State
-Updated: 2026-12-08 by Claude (Opus 5.5)
+Updated: 2026-12-17 by Claude (Opus 5.5)
 
 ## Now
 
-1.11.1 is released (PUC 6.0). `develop` carries the fleet "current and consistent" pass: the fleet exclusion list in `.distignore` and `.gitattributes`, PHPStan at level 5 with a day-one baseline (33 errors), `config.platform.php` pinned to `Requires PHP` 8.1, and `mai-sites.json` gitignored. Composer deps are current (PUC 6.0, deployable-guard 1.2.0).
+1.11.2 is released (GitHub release made by the tag workflow). It fixes a `case` ending in a semicolon in `maicca_is_editor()`, which PHP 8.5 deprecates, and ships the fleet exclusion list, `Tested up to: 7.2` and PHPStan at level 5 with a baseline. Composer deps are current (PUC 6.0, deployable-guard 1.2.0).
 
 ## Next
 
-- Patch re-release with the new exclusions (fleet plan decision 4B), when Mike approves it.
 - `PLAN-descendants-and-performance.md` sits at the repo root, outside `docs/`, so it ships in installed copies. Move it to `docs/plans/` (or archive it) when that work is picked up.
 
 ## Blocked / waiting on
