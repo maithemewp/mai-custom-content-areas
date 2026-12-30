@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.11.3 (12/30/26)
+* Fixed: On PHP older than 8.1 the plugin now turns itself off with a notice in the Dashboard, instead of taking the whole site down.
+
 ## 1.11.2 (12/17/26)
 * Changed: Tested up to WordPress 7.2.
 * Fixed: A PHP 8.5 deprecation notice from a `case` ending in a semicolon.

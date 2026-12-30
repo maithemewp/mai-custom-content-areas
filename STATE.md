@@ -1,13 +1,12 @@
 # State
-Updated: 2026-12-08 by Claude (Opus 5.5)
+Updated: 2026-12-30 by Claude (Opus 5.6)
 
 ## Now
 
-1.11.1 is released (PUC 6.0). `develop` carries the fleet "current and consistent" pass: the fleet exclusion list in `.distignore` and `.gitattributes`, PHPStan at level 5 with a day-one baseline (33 errors), `config.platform.php` pinned to `Requires PHP` 8.1, and `mai-sites.json` gitignored. Composer deps are current (PUC 6.0, deployable-guard 1.2.0).
+1.11.3 is the PHP guard release (`php-guard.php`, minimum PHP 8.1; GitHub release made by the tag workflow). The repo also carries the fleet exclusion list and PHPStan at level 5 with a baseline, neither of which ships to sites. Composer deps are current (PUC 6.0, deployable-guard 1.2.0).
 
 ## Next
 
-- Patch re-release with the new exclusions (fleet plan decision 4B), when Mike approves it.
 - `PLAN-descendants-and-performance.md` sits at the repo root, outside `docs/`, so it ships in installed copies. Move it to `docs/plans/` (or archive it) when that work is picked up.
 
 ## Blocked / waiting on

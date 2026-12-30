@@ -4,7 +4,7 @@
  * Plugin Name:     Mai Custom Content Areas
  * Plugin URI:      https://bizbudding.com/mai-theme/plugins/mai-custom-content-areas/
  * Description:     Display content, calls to action, ads, etc. on posts, pages, and custom post types conditionally by category, tag, taxonomy, entry title, and more.
- * Version:         1.11.2
+ * Version:         1.11.3
  * Requires PHP:    8.1
  * Tested up to:    7.2
  *
@@ -17,6 +17,16 @@ if ( ! defined( 'ABSPATH' ) ) exit;
 
 // Must be at the top of the file.
 use YahnisElsts\PluginUpdateChecker\v6\PucFactory;
+
+if (
+	is_readable( __DIR__ . '/php-guard.php' )
+	&& ! ( require __DIR__ . '/php-guard.php' )(
+		'8.1',
+		'Mai Custom Content Areas'
+	)
+) {
+	return;
+}
 
 /**
  * Main Mai_CCA_Plugin Class.
@@ -94,7 +104,7 @@ final class Mai_CCA_Plugin {
 	private function setup_constants() {
 		// Plugin version.
 		if ( ! defined( 'MAI_CCA_VERSION' ) ) {
-			define( 'MAI_CCA_VERSION', '1.11.2' );
+			define( 'MAI_CCA_VERSION', '1.11.3' );
 		}
 
 		// Plugin Folder Path.
